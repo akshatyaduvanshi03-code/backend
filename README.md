@@ -99,6 +99,7 @@ Refer to the project README for its implementation details and instructions.
 | **Unit 2 – Data Model** | Python data model and SQLite database demonstration | [Open project](./Theory/Unit2/DataModel/) |
 | **Unit 2 – JWT Authentication** | JWT-based authentication implementation | [Open project](./Theory/Unit2/JWT_Authentication/) |
 | **Unit 3 – Docker Demo** | Docker practical work | [Open project](./Theory/Unit3/docker-demo/) |
+| **Unit 4 – PBL Assignment** | Containerized Django To-Do App with Docker Compose, `automationTesting.py`, and GitHub Actions CI/CD | [PBL Assignment](https://github.com/akshatyaduvanshi03-code/django-todo-docker-cicd) |
 
 ## Technologies Used
 
