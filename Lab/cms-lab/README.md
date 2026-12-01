@@ -79,7 +79,7 @@ A post is stored like:
 {
   "title": "Introduction to MongoDB",
   "content": "MongoDB is a document-oriented database.",
-  "author": "Prashu",
+  "author": "Akshat Aditya Singh",
   "createdAt": "Generated automatically",
   "_id": "Generated automatically by MongoDB"
 }

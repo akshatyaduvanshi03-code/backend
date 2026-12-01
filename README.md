@@ -14,8 +14,8 @@ A collection of coursework, practical experiments, assignments, and learning pro
 
 | Detail | Information |
 |---|---|
-| **Name** | Prashu Chauhan |
-| **SAP ID** | 590016978 |
+| **Name** | Akshat Aditya Singh |
+| **SAP ID** | 590018789 |
 | **Batch** | 05 (Core) |
 | **Semester** | 5th |
 | **Subject** | Backend Development |
@@ -136,7 +136,7 @@ Use the `Pipfile` in the relevant project folder to install its dependencies wit
 
 <div align="center">
 
-**Prashu Chauhan** · Backend Development · CSFS3008P
+**Akshat Aditya Singh** (SAP ID: 590018789) · Backend Development · CSFS3008P
 
 Submitted to **Prateek Raj**
 

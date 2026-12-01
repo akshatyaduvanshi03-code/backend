@@ -65,7 +65,7 @@ docker rm django-todo
 
 ## Live application
 
-The Render web service is deployed: https://prashu-exp15-django-todo.onrender.com/
+The Render web service is deployed: https://akshat-exp15-django-todo.onrender.com/
 
 Open the link and verify create, edit, complete/reopen and delete operations. The first request after inactivity may take time while the free instance wakes.
 
@@ -76,7 +76,7 @@ The repository root contains \`render.yaml\`, a Render Blueprint that defines a 
 1. Push/confirm the latest changes on the GitHub \`main\` branch.
 2. Sign in to Render at https://dashboard.render.com/.
 3. Choose **New → Blueprint**.
-4. Connect the GitHub repository **PrashuChauhan2764/Backend**.
+4. Connect the GitHub repository **akshatyaduvanshi03-code/backend**.
 5. Render detects the root \`render.yaml\`. Review the web service and database resources.
 6. Apply the Blueprint and wait for the first deployment to finish.
 7. Open the generated \`*.onrender.com\` service URL shown in the Render dashboard.
