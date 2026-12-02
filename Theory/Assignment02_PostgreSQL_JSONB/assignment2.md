@@ -1,6 +1,6 @@
 # Assignment 2 — PostgreSQL as SQL + NoSQL: Working with JSONB
 
-**Student:** Akshat Aditya Singh  
+**Student:** AKSHAT ADITYA SINGH  
 **SAP ID:** 590018789  
 **Course:** Backend Development
 

@@ -9,7 +9,7 @@ templates = Jinja2Templates(directory="templates")
 @app.get("/")
 def home(request: Request):
 
-    name = "Akshat Aditya Singh"
+    name = "AKSHAT ADITYA SINGH"
     sap_id = "590018789"
     batch = "B.Tech CSE - 2024"
 

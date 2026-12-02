@@ -14,7 +14,7 @@ A collection of coursework, practical experiments, assignments, and learning pro
 
 | Detail | Information |
 |---|---|
-| **Name** | Akshat Aditya Singh |
+| **Name** | AKSHAT ADITYA SINGH |
 | **SAP ID** | 590018789 |
 | **Batch** | 05 (Core) |
 | **Semester** | 5th |
@@ -136,7 +136,7 @@ Use the `Pipfile` in the relevant project folder to install its dependencies wit
 
 <div align="center">
 
-**Akshat Aditya Singh** (SAP ID: 590018789) · Backend Development · CSFS3008P
+**AKSHAT ADITYA SINGH** (SAP ID: 590018789) · Backend Development · CSFS3008P
 
 Submitted to **Prateek Raj**
 
